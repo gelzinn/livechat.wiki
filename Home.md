@@ -1,4 +1,4 @@
-# Live Chat
+# Live Chat 💬
 
 ### Overview
 
