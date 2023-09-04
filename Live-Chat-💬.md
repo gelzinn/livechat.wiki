@@ -1,5 +1,3 @@
-# Live Chat 💬
-
 ### Overview
 
 Live Chat is a web-based real-time communication platform that enables instant interaction among users. This initial version marks a milestone in the development of an interactive and dynamic chat experience, offering a wide range of applications for online communication and collaboration.
